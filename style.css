@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.logo span { color: #3498db; }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: #333;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover { color: #3498db; }
+
+.btn-cta {
+    background: #25d366;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero */
+header {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1523050853063-bd388f9c7d13?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 { font-size: 3rem; margin-bottom: 1rem; }
+
+.btn-main {
+    padding: 15px 30px;
+    font-size: 18px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* Section Styling */
+section { padding: 80px 20px; text-align: center; }
+
+h2 { margin-bottom: 40px; font-size: 2.5rem; }
+
+/* Grid Containers */
+.feature-container, .card-container, .price-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Cards */
+.feature-box, .card, .price-table {
+    padding: 30px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature-box i { font-size: 40px; color: #3498db; margin-bottom: 15px; }
+
+.price-table.featured {
+    background: #2c3e50;
+    color: white;
+    transform: scale(1.05);
+}
+
+.price { font-size: 2rem; font-weight: bold; margin: 20px 0; }
+
+button {
+    padding: 10px 20px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer { background: #2c3e50; color: white; padding: 20px; text-align: center; }
+/* --- Dasar & Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    overflow-x: hidden; /* Mencegah scroll ke samping di HP */
+}
+
+/* --- Navbar Responsif --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+/* Sembunyikan menu di HP (Bisa dikembangkan dengan Hamburger Menu) */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Menyederhanakan tampilan untuk pemula */
+    }
+}
+
+/* --- Hero Section (Fleksibel) --- */
+header {
+    min-height: 60vh;
+    padding: 100px 20px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: clamp(1.8rem, 5vw, 3rem); /* Ukuran font otomatis mengecil di layar kecil */
+    margin-bottom: 15px;
+}
+
+/* --- Grid System (Paling Penting untuk Mobile) --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.grid-layout {
+    display: grid;
+    /* Ini akan membuat kolom otomatis turun ke bawah jika layar sempit */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* --- Card & Box Styling --- */
+.card, .feature-box, .price-table {
+    background: #fdfdfd;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.price-table.featured {
+    background: #2c3e50;
+    color: white;
+    transform: scale(1); /* Reset scale agar tidak overlap di mobile */
+}
+
+/* --- Tombol WhatsApp Fleksibel --- */
+.btn-whatsapp {
+    display: inline-block;
+    width: 100%; /* Full width di HP agar mudah diklik jempol */
+    max-width: 300px;
+    background: #25d366;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* --- Media Queries Khusus Mobile (< 600px) --- */
+@media (max-width: 600px) {
+    section {
+        padding: 50px 15px;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    .price-table.featured {
+        transform: scale(1); /* Hilangkan efek zoom agar tidak berantakan */
+    }
+    
+    header {
+        padding: 60px 15px;
+    }
+}
+/* Container Logo */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Jarak antara gambar dan tulisan */
+}
+
+/* Pengaturan Gambar Logo */
+.logo-img {
+    height: 45px; /* Sesuaikan tinggi logo */
+    width: auto;  /* Lebar otomatis mengikuti proporsi */
+    object-fit: contain;
+}
+
+/* Pengaturan Tulisan di samping Logo */
+.logo-text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+    line-height: 1;
+}
+
+.logo-text span {
+    color: #3498db;
+}
+
+/* Penyesuaian untuk Handphone (Layar Kecil) */
+@media (max-width: 480px) {
+    .logo-img {
+        height: 35px; /* Logo sedikit mengecil di HP */
+    }
+    .logo-text {
+        font-size: 16px; /* Tulisan sedikit mengecil di HP */
+    }
+    nav {
+        padding: 10px 3%; /* Margin lebih rapat di HP */
+    }
+}
